@@ -1,0 +1,10 @@
+  if(item.types.includes("image/png")){
+        const blob = await item.getType("image/png")
+        console.log("blob",blob);
+        const url  = URL.createObjectURL(blob);
+        console.log("url",url);
+        const img = document.createElement("img");
+        img.src = url;
+        console.log(img);
+        return;
+      }
